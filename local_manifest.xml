@@ -5,7 +5,7 @@
   <remote name="gl" fetch="https://gitlab.com/" />
 
   <!-- Device trees -->
-  <project path="device/xiaomi/dash" name="Project-Hikari-MewType/MewType-device_xiaomi_dash" remote="gh" revision="main" />
+  <project path="device/xiaomi/dash" name="Project-Hikari-MewType/MewType-device_xiaomi_dash-EX6.12" remote="gh" revision="main" />
   <project path="device/xiaomi/dash-miuicamera" name="oss-dash/android_device_xiaomi_dash-miuicamera" remote="gh" revision="lineage-24.0" />
 
   <!-- Vendor blobs -->
